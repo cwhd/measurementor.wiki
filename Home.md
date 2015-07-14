@@ -5,3 +5,4 @@ used as an example data collection system in the book [Agile Metrics In Action](
 
 * [Getting Started](GettingStarted)
 * [Run Vagrant](RunVagrant)
+* [Run Local](RunLocal)
